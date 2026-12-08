@@ -1,6 +1,6 @@
 # Signet Kotlin SDK
 
-Licensing for Android apps and any Kotlin or Java app: desktop (Compose, Swing, JavaFX),
+[Signet](https://signetzero.com/) licensing for Android apps and any Kotlin or Java app: desktop (Compose, Swing, JavaFX),
 command-line tools and servers. Activate a key, check it offline whenever you like,
 re-check it in the background, free the seat, and find updates.
 
