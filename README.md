@@ -166,3 +166,8 @@ license through update, download, seats and revocation. GitHub Actions runs both
 emulators, at API 21 (Android 5, the oldest this file supports) and a current one, after
 compiling the file against the real Android API with lint's NewApi check
 (`.github/workflows/kotlin-android.yml`).
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
